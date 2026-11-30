@@ -1,0 +1,7 @@
+{
+  "name": "cat-hotel-review-one-line",
+  "version": "1.0.0",
+  "description": "The funniest one-line hotel review a cat would leave for its human.",
+  "type": "module",
+  "license": "MIT"
+}
